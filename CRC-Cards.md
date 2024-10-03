@@ -1,5 +1,10 @@
 ## CRC Cards for Event Lottery System
 
+### Actors
+* Entrant: a person who signs up for an event
+* Organizer: the entity that runs the event
+* Administrator: The entity that administers and runs the infrastructure
+
 ### Entrant
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
