@@ -1,6 +1,7 @@
 # User
 
-##US 01.01.01
+## US 01.01.01
+
 As an entrant, I want to join the waiting list for a specific event
 
 US 01.01.02 As an entrant, I want to leave the waiting list for a specific event
