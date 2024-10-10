@@ -11,6 +11,8 @@ Welcome to the carbon-project wiki!
 - Sarthak-AgarwalGit
 
 # Meetings:
+[Meeting](https://github.com/CMPUT301F24carbon/carbon-project/wiki/Meetings-and-Minutes-Tracking)
+
 # Project Progress:
 - Part 1
 - Part 2
