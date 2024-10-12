@@ -10,14 +10,20 @@
 | ------------- | ------------- |
 | Manage clients personal information such as name, address, phone number | Event, Organizer |
 | Join and unjoin waiting lists for any event | Event |
-| Update their information | Client |
-| Request to delete their profile | Client, Admin |
+| Accept or decline invitations to events | Event |
+| Update their information | FirebaseService |
+| Receive notifications for lottery results and updates | NotificationService |
+| Request to delete their profile | Admin |
+| Opt out of notifications from organizers and admin | NotificationService |
 
 ### Organizer
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
 | Create and manage events such as date, time, location, capacity, price | Event |
+| Generate and store QR codes for event promotion | Event |
 | View and manage the list of entrants for an event | Entrant |
+| Notify selected entrants and handle cancellations | NotificationService, Event |
+| Request to delete their profile | Admin |
 
 ### Event
 | Responsibilities  | Collaborators|
@@ -26,8 +32,23 @@
 | Manage the waiting list for the event | Entrant |
 | Randomly select entrant when registration closes | Organizer, Client |
 
+### Lottery System
+| Responsibilities  | Collaborators|
+| ------------- | ------------- |
+| Randomly select entrants from event waiting lists | Event |
+| Re-sample entrants when someone declines or cancels | Event, Organizer|
+
 ### Admin
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Manage all events such as creating, updating and deleting events | Event |
-| Manage client profiles such as deleting or editing them | Entrant |
+| Manage all events such as creating, updating and deleting events | Event, Organizer |
+| Manage client profiles such as deleting or editing them | Entrant, Organizer |
+| Remove inappropriate event posters or QR codes | Entrant, FirebaseService |
+
+### NotificationService
+| Responsibilities  | Collaborators|
+| ------------- | ------------- |
+| Send notifications to entrants for lottery results, cancellations, or event updates| Entrant, Organizer |
+| Notify organizers about event updates or entrant status changes | Organizer, Event, FirebaseService |
+| Handle opting in/out of notifications by entrants and organizers | Entrant, Organizer |
+| Handle opt out functionality for users | Entrant|
