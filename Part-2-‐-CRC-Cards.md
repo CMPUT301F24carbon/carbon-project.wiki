@@ -8,29 +8,37 @@
 ### Entrant
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Manage clients personal information such as name, address, phone number | Event, Organizer |
+| Login by using device fingerprint | FirebaseService |
+| Manage clients personal information such as name, address, phone number | FirebaseService |
+| Generate profile image according to profile name | FirebaseService |
 | Join and unjoin waiting lists for any event | Event |
+| Scan the QR code to view and join an event | Event |
 | Accept or decline invitations to events | Event |
 | Update their information | FirebaseService |
 | Receive notifications for lottery results and updates | NotificationService |
 | Request to delete their profile | Admin |
+| Request to delete an event | Admin |
 | Opt out of notifications from organizers and admin | NotificationService |
 
 ### Organizer
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
 | Create and manage events such as date, time, location, capacity, price | Event |
-| Generate and store QR codes for event promotion | Event |
+| Delete an existing event | Event |
+| Generate and save a QR code for event promotion | Event |
+| Send notification to certain Entrants | Entrant, NotificationService|
 | View and manage the list of entrants for an event | Entrant |
+| Check entrants' location on a map | Entrant, Event |
+| Designate a entrant who will be selected | Entrant, Event | 
 | Notify selected entrants and handle cancellations | NotificationService, Event |
 | Request to delete their profile | Admin |
 
 ### Event
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Store event details such as name, date, time, location and capacity| Entrant, Organizer |
+| Store event details such as name, date, time, location and capacity| Entrant, Organizer, FirebaseService |
 | Manage the waiting list for the event | Entrant |
-| Randomly select entrant when registration closes | Organizer, Client |
+| Randomly select entrant when registration closes | Organizer, Lottery System |
 
 ### Lottery System
 | Responsibilities  | Collaborators|
