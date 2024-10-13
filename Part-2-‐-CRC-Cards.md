@@ -50,9 +50,11 @@
 ### Admin
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Manage all events such as creating, updating and deleting events | Event, Organizer |
-| Manage client profiles such as deleting or editing them | Entrant, Organizer |
-| Remove inappropriate event posters or QR codes | Organizer, FirebaseService |
+| Manage and delete events, profiles, or inappropriate QR codes | Event, Organizer, Entrant, QRCodeService |
+| Oversee event registrations and participant lists for all events | Entrant, Organizer |
+| Enforce app policy and remove non-compliant content or users | Organizer, Entrant |
+| Browse events, profiles, and QR codes to ensure app integrity | Event, Organizer, FirebaseService |
+| Manage notifications and ensure communication remains compliant | NotificationService |
 
 ### NotificationService
 | Responsibilities  | Collaborators|
