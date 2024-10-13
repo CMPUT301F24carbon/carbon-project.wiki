@@ -8,17 +8,17 @@
 ### Entrant
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Login by using device fingerprint | FirebaseService |
+| Login by using device fingerprint or by id | FirebaseService |
 | Manage clients personal information such as name, address, phone number | FirebaseService |
-| Generate profile image according to profile name | FirebaseService |
-| Join and unjoin waiting lists for any event | Event |
-| Scan the QR code to view and join an event | Event |
-| Accept or decline invitations to events | Event |
-| Update their information | FirebaseService |
-| Receive notifications for lottery results and updates | NotificationService |
+| Generate profile image deterministically based on profile name if no image is uploaded | FirebaseService |
+| Join and unjoin waiting lists for any event | Event, Organizer |
+| Scan the QR code to view event details or join the waiting list | Event, QRCodeService |
+| Accept or decline invitations to events | Event, NotificationService |
+| Update their information (name, email, phone) | FirebaseService |
+| Receive notifications for lottery results, event updates, and cancellations | NotificationService |
+| Opt-in or opt-out of notifications from organizers and admin | NotificationService, Organizer, Admin |
+| Upload or delete profile picture | FirebaseService |
 | Request to delete their profile | Admin |
-| Request to delete an event | Admin |
-| Opt out of notifications from organizers and admin | NotificationService |
 
 ### Organizer
 | Responsibilities  | Collaborators|
@@ -33,6 +33,7 @@
 | Designate a entrant who will be selected | Entrant, Event | 
 | Notify selected entrants and handle cancellations | NotificationService, Event |
 | Request to delete their profile | Admin |
+| Request to delete their event | Admin |
 
 ### Event
 | Responsibilities  | Collaborators|
