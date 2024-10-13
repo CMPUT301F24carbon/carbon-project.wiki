@@ -52,7 +52,7 @@
 | ------------- | ------------- |
 | Manage all events such as creating, updating and deleting events | Event, Organizer |
 | Manage client profiles such as deleting or editing them | Entrant, Organizer |
-| Remove inappropriate event posters or QR codes | Entrant, FirebaseService |
+| Remove inappropriate event posters or QR codes | Organizer, FirebaseService |
 
 ### NotificationService
 | Responsibilities  | Collaborators|
