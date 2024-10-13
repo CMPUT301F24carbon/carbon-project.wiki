@@ -25,22 +25,25 @@
 | ------------- | ------------- |
 | Include all the functions as an entrant | Entrant |
 | Create and manage events such as date, time, location, capacity, price | Event |
-| Delete an existing event | Event |
-| Generate and save a QR code for event promotion | Event |
-| Send notification to certain Entrants | Entrant, NotificationService|
+| Generate and save a QR code for event promotion | Event, QRCodeService |
+| Notify entrants of their selection and send event updates | Entrant, NotificationService|
+| Replace entrants in the lottery pool when someone cancels | LotterySystem, Event |
 | View and manage the list of entrants for an event | Entrant |
 | Check entrants' location on a map | Entrant, Event |
-| Designate a entrant who will be selected | Entrant, Event | 
+| Designate an entrant who will be selected | Entrant, Event | 
 | Notify selected entrants and handle cancellations | NotificationService, Event |
+| Cancel or update event details | Event, FirebaseService |
 | Request to delete their profile | Admin |
 | Request to delete their event | Admin |
 
 ### Event
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Store event details such as name, date, time, location and capacity| Entrant, Organizer, FirebaseService |
+| Store event details such as name, date, time, location, capacity and description | Organizer, FirebaseService |
 | Manage the waiting list for the event | Entrant |
 | Randomly select entrant when registration closes | Organizer, Lottery System |
+| Handle re-sampling for cancellations or declines | LotterySystem, Organizer |
+| Provide event QR code for participants | Organizer, QRCodeService |
 
 ### Lottery System
 | Responsibilities  | Collaborators|
@@ -64,3 +67,9 @@
 | Notify organizers about event updates or entrant status changes | Organizer, Event, FirebaseService |
 | Handle opting in/out of notifications by entrants and organizers | Entrant, Organizer |
 | Handle opt out functionality for users | Entrant|
+
+### QRCodeService
+| Responsibilities  | Collaborators|
+| ------------- | ------------- |
+| Generate and manage QR codes for event promotion | Event |
+| Allow entrants to scan QR codes to join waiting lists or view event details | Entrant, Event |
