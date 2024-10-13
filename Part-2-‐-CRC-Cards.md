@@ -23,6 +23,7 @@
 ### Organizer
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
+| Include all the functions as an entrant | Entrant |
 | Create and manage events such as date, time, location, capacity, price | Event |
 | Delete an existing event | Event |
 | Generate and save a QR code for event promotion | Event |
