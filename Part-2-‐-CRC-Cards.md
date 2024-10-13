@@ -18,6 +18,7 @@
 | Receive notifications for lottery results, event updates, and cancellations | NotificationService |
 | Opt-in or opt-out of notifications from organizers and admin | NotificationService, Organizer, Admin |
 | Upload or delete profile picture | FirebaseService |
+| Report an event| Admin |
 | Request to delete their profile | Admin |
 
 ### Organizer
