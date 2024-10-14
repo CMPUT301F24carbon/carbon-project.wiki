@@ -74,3 +74,21 @@
 | ------------- | ------------- |
 | Generate and manage QR codes for event promotion | Event |
 | Allow entrants to scan QR codes to join waiting lists or view event details | Entrant, Event |
+
+### Facility
+| Responsibilities  | Collaborators|
+| ------------- | ------------- |
+| Hold list of Events at said facility | Event |
+| Allow Admin to delete events at this facility | Admin, Event |
+
+### FacilityList
+| Responsibilities  | Collaborators|
+| ------------- | ------------- |
+| Hold and display a list of all Facilities registered on the app | Facility |
+| Allow Admin to delete a facility and all associated events | Admin, Facility |
+
+### UserList
+| Responsibilities  | Collaborators|
+| ------------- | ------------- |
+| Hold list of  User profiles registered on app | Entrant, Organizer, Admin |
+| Allow Admin to delete users that violate rules | Admin, Entrant, Organizer |
