@@ -78,7 +78,8 @@
 ### Facility
 | Responsibilities  | Collaborators|
 | ------------- | ------------- |
-| Hold list of Events at said facility | Event |
+| Have profile that is editable by an Organizer | Organizer |
+| Hold list of Events unique to this facility | Event |
 | Allow Admin to delete events at this facility | Admin, Event |
 
 ### FacilityList
