@@ -8,7 +8,7 @@ Welcome to the carbon-project wiki!
 - gagan77 gcheema
 - akashbrar1 akashjot
 - Lilacrity ayyub
-- Sarthak-AgarwalGit
+- Sarthak-AgarwalGit sagarwa7
 
 # Meetings:
 [Meeting](https://github.com/CMPUT301F24carbon/carbon-project/wiki/Meetings-and-Minutes-Tracking)
