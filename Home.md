@@ -2,7 +2,8 @@ Welcome to the carbon-project wiki!
 
 [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
-# Members:
+# Members
+| ------------- | ------------- |
 | yingwen-liu | yingwen3 |
 | Abdulrehman-Zia | abdulre1 |
 | gagan77 | gcheema |
@@ -10,10 +11,10 @@ Welcome to the carbon-project wiki!
 | Lilacrity | ayyub |
 | Sarthak-AgarwalGit | sagarwa7 |
 
-# Meetings:
+# Meetings
 [Meeting](https://github.com/CMPUT301F24carbon/carbon-project/wiki/Meetings-and-Minutes-Tracking)
 
-# Project Progress:
+# Project Progress
 - Part 1
 - Part 2
 - Part 3
