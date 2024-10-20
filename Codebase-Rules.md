@@ -3,4 +3,7 @@
 2. Each pull request must mention an issue it fixes.
 3. Pull Request naming convention `issue\problem_it_addresses` such as `front-end\added_a_button_on_home_page`
 
+## Naming Conventions
+1. All IDs of the components in layout should follow this format: type_function_screenName, e.g button_scanQR_eventList
+
 ## Documentation
