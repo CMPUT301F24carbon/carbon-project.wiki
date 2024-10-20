@@ -3,7 +3,7 @@ Welcome to the carbon-project wiki!
 [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
 # Members
-| GitHub | CCID |
+| Username | CCID |
 | ------------- | ------------- |
 | yingwen-liu | yingwen3 |
 | Abdulrehman-Zia | abdulre1 |
