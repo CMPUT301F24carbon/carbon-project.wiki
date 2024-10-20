@@ -4,6 +4,6 @@
 3. Pull Request naming convention `issue\problem_it_addresses` such as `front-end\added_a_button_on_home_page`
 
 ## Naming Conventions
-1. All IDs of the components in layout should follow this format: `id/type_function_screenName`, e.g `id/button_scanQR_eventList`
+1. All the IDs of components in layout xml should follow this format: `id/type_function_screenName`, e.g `id/button_scanQR_eventList`
 
 ## Documentation
