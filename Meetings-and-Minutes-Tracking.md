@@ -7,7 +7,7 @@
 ### Work Spilt (Oct 10 Meeting notes)
 * `Gagan, Ayyub and Vincent will work on Object Oriented Analysis`
 * `Akash, Abdul and Sarthak will work on Mockup screen.`
-* `All members meet up on Oct 14 to finish the storyboard sequence.`
+* `All members meet up on Oct 14 to finish the storyboard sequence. Missing member Abdul`
 
 
 ## Part 3: Half-Way Checkpoint (Meeting)
@@ -20,6 +20,7 @@
 - Meeting at 4PM on Nov 27/2024 to discuss the last minutes questions from Bruce.
 - In person meeting at Lab to spilt up the workflow for final process.
 - Meeting at 6PM on Nov 29/2024 to Everybody demoed their part but Adbul did not finish notification and has promised to finish it for Nov 30/2024. Contacted Bruce to address part 3 feedback concerns.
-- Meeting at 4PM with Abdul finished the notification, need to test out with Vincent work and NotificationService class needs to be moved in Views folder NOT model.
+- Meeting at 4PM on Nov 30/2024 with Abdul finished the notification, need to test out with Vincent work and NotificationService class needs to be moved in Views folder NOT model.
 - Meeting at 8PM with Vincent and Aayub to discuss their parts.
+- Meeting at 4PM on Dec 1/2024 to finalize the project.
  
