@@ -6,3 +6,5 @@
 
 # Tool Use
 - Discord, Google Meets to communicate meetings and discuss project progress as well as assigning work and GitHub.
+
+https://github.com/CMPUT301F24carbon/carbon-project/wiki/Meetings-and-Minutes-Tracking[Meeting Track]
