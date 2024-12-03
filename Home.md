@@ -14,9 +14,3 @@ Welcome to the carbon-project wiki!
 
 # Meetings
 [Meeting](https://github.com/CMPUT301F24carbon/carbon-project/wiki/Meetings-and-Minutes-Tracking)
-
-# Project Progress
-- Part 1
-- Part 2
-- Part 3
-- Part 4
