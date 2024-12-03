@@ -22,5 +22,7 @@
 - Meeting at 6PM on Nov 29/2024 to Everybody demoed their part but Adbul did not finish notification and has promised to finish it for Nov 30/2024. Contacted Bruce to address part 3 feedback concerns.
 - Meeting at 4PM on Nov 30/2024 with Abdul finished the notification, need to test out with Vincent work and NotificationService class needs to be moved in Views folder NOT model.
 - Meeting at 8PM with Vincent and Aayub to discuss their parts.
-- Meeting at 4PM on Dec 1/2024 to finalize the project.
+- Meeting at 4PM on Dec 1/2024 to finalize the project. Met again from 7PM - 2PM.
+- Meeting at 11 on Dec 2/2024 to finish the project.
+- Final meeting to go through the project as a team before Demo on Dec 3/2024.
  
