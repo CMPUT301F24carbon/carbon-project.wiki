@@ -1,6 +1,7 @@
 
 # UML
 [Lab.pdf](https://github.com/user-attachments/files/17987848/Lab.pdf)
+![Lab](https://github.com/user-attachments/assets/c2dc7c0a-1129-4d45-a850-98d21cba5420)
 
 # User Interface Mockups
 <img width="788" alt="Screenshot 2024-12-03 at 3 46 02 PM" src="https://github.com/user-attachments/assets/cf3d3721-17a6-4bde-9634-4c88e64de5a2">
